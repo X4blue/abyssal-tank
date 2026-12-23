@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Abyssal Tank 2.6 • Rust + Bevy + wgpu + WGSL</title>
+  <link data-trunk rel="copy-dir" href="assets" />
+  <link data-trunk rel="rust" data-wasm-opt="z" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #020c1d;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    canvas {
+      display: block;
+      width: 100vw !important;
+      height: 100vh !important;
+      outline: none;
+      touch-action: manipulation;
+    }
+    .wasm-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #bff8ff;
+      background: radial-gradient(circle at 50% 30%, #0b395c, #020c1d 70%);
+      pointer-events: none;
+      z-index: -1;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <div class="wasm-loader">
+    <h2>Abyssal Tank 2.6</h2>
+    <p>Đang khởi động Bevy • wgpu • WGSL • WebAssembly…</p>
+  </div>
+  <canvas id="abyssal-canvas"></canvas>
+</body>
+</html>
